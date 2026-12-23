@@ -14,6 +14,7 @@ The app fetches real-time news using the **NewsData API** and displays articles 
 * 🔗 **Direct link to full article**
 * ⚡ **Fast API based news fetching**
 * 📱 **Responsive design**
+* 🌙 **Dark mode with saved preference**
 
 ---
 
@@ -33,13 +34,13 @@ The app fetches real-time news using the **NewsData API** and displays articles 
 1. Clone the repository
 
 ```
-git clone https://github.com/yourusername/global-news-explorer.git
+git clone https://github.com/Coderxyz999/Global-News-App.git
 ```
 
 2. Navigate to the project folder
 
 ```
-cd global-news-explorer
+cd Global-News-App
 ```
 
 3. Open the project
@@ -55,6 +56,9 @@ This project uses the **NewsData API** to fetch real-time news.
 API Website
 https://newsdata.io/
 
+The browser application reads the API key from the `API_KEY` constant in `index.html`.
+For a local or deployed copy, replace that value with an API key from NewsData.io.
+
 Example API request:
 
 ```
@@ -65,11 +69,19 @@ https://newsdata.io/api/1/news?apikey=YOUR_API_KEY&country=in&language=en
 
 ## 💡 How It Works
 
-1. User types a **country name**
+1. User types a supported **country name**
 2. Selects the **language**
 3. Clicks **Get News**
 4. The application sends a request to the **News API**
 5. News articles are displayed in a **card layout**
+
+---
+
+## 🌐 Supported selections
+
+The country lookup currently supports: India, USA, Canada, Australia, Germany, France, Italy, Spain, Japan, China, Brazil, Mexico, Pakistan, Bangladesh, Nepal, Russia, and the UK.
+
+The language selector currently supports English, Hindi, Bengali, French, and Spanish.
 
 ---
 
@@ -81,15 +93,8 @@ If you would like to improve this project, feel free to fork the repository and 
 
 ---
 
-## 📜 License
-
-This project is open source and available under the **MIT License**.
-
----
-
 ## 👨‍💻 Author
 
 **Gourav Kumar Routh**
 
 If you like this project, consider giving it a ⭐ on GitHub!
-
